@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0f">
+  <title>Premium Navigation Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <div class="tags" aria-label="Technologies"><span>#MZcode</span><span>#HTML</span><span>#CSS</span></div>
+    <header class="intro">
+      <h1>Premium <em>Navigation Menu</em></h1>
+      <p>Full video on youtube: <a href="https://www.youtube.com/@mzcode01" target="_blank" rel="noreferrer">@mzcode01</a></p>
+    </header>
+
+    <section class="showcase" aria-label="Interactive premium navigation menu">
+      <nav class="nav-container" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li class="nav-item active" data-label="Home">
+            <button class="nav-link" type="button" aria-current="page" aria-label="Home">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg>
+              <span class="nav-label">Home</span><i class="indicator"></i>
+            </button>
+          </li>
+          <li class="nav-item" data-label="Work">
+            <button class="nav-link" type="button" aria-label="Work">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5V3.8A1.8 1.8 0 0 1 10.8 2h2.4A1.8 1.8 0 0 1 15 3.8V5h3.5A2.5 2.5 0 0 1 21 7.5v10a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-10A2.5 2.5 0 0 1 5.5 5H9Zm2 0h2V4h-2v1Z"/></svg>
+              <span class="nav-label">Work</span><i class="indicator"></i>
+            </button>
+          </li>
+          <li class="nav-item" data-label="Contact">
+            <button class="nav-link" type="button" aria-label="Contact">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13Zm2 .2 7 5.2 7-5.2"/></svg>
+              <span class="nav-label">Contact</span><i class="indicator"></i>
+            </button>
+          </li>
+          <li class="nav-item" data-label="Settings">
+            <button class="nav-link" type="button" aria-label="Settings">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.8 7.8 0 0 0 0-2l2-1.5-2-3.5-2.4 1a7.8 7.8 0 0 0-1.7-1L15 3h-6l-.4 3a7.8 7.8 0 0 0-1.7 1l-2.4-1-2 3.5 2 1.5a7.8 7.8 0 0 0 0 2l-2 1.5 2 3.5 2.4-1a7.8 7.8 0 0 0 1.7 1L9 21h6l.4-3a7.8 7.8 0 0 0 1.7-1l2.4 1 2-3.5-2.1-1.5ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg>
+              <span class="nav-label">Settings</span><i class="indicator"></i>
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <p class="selection" id="selection" aria-live="polite">Selected: <strong>Home</strong></p>
+    </section>
+
+    <section class="code-window" aria-label="CSS code shown in the reference">
+      <div class="window-head"><div class="window-dots"><i></i><i></i><i></i></div><b>CSS</b></div>
+      <pre><code><span class="selector">.nav-container</span> {
+  background: <span class="fn">var</span>(--surface);
+  padding: 1.25rem 2rem;
+  border-radius: 1.5rem;
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: #1e272e;
+}
+<span class="selector">.nav-menu</span> {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+<span class="selector">.nav-item</span> {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}</code></pre>
+    </section>
+    <footer><span>HTML · CSS · JAVASCRIPT</span><span>INTERACTIVE RECREATION</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
